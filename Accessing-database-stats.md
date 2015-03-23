@@ -1,5 +1,7 @@
 # Accessing database stats
 
+TODO more documentation
+
 ### Get the player stats
 
 ######  Using Bukkit's metadata API
