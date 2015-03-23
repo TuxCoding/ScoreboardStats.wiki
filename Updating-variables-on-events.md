@@ -8,6 +8,7 @@ package yourdomain.yourplugin;
 
 import com.github.games647.scoreboardstats.ScoreboardStats;
 import com.github.games647.scoreboardstats.variables.ReplaceEvent;
+import com.github.games647.scoreboardstats.variables.ReplaceManager;
 import com.github.games647.scoreboardstats.variables.VariableReplacer;
 
 import org.bukkit.entity.Player;
@@ -17,16 +18,21 @@ import org.bukkit.event.player.PlayerChangedWorldEvent;
 import org.bukkit.event.player.PlayerJoinEvent;
 import org.bukkit.plugin.java.JavaPlugin;
 
-public class YourPlugin extends JavaPlugin implements VariableReplacer, Listener {
+public class YourPlugin extends JavaPlugin 
+        implements VariableReplacer, Listener {
 
-    private ScoreboardStats scoreboardstats = JavaPlugin.getPlugin(ScoreboardStats.class);
+    private ReplaceManager replaceManager;
 
     @Override
     public void onEnable() {
-        scoreboardstats.getReplaceManager().register(this, this, "variable", "worldChanged");
+        ScoreboardStats scoreboardStats = JavaPlugin
+                .getPlugin(ScoreboardStats.class);
+        replaceManager = scoreboardStats.getReplaceManager();
+        
+        replaceManager.register(this, this, "variable", "worldChanged");
    }
 
-    public void onReplace(Player player, String variable, ReplaceEvent replaceEvent) {
+    public void onReplace(Player player, String var, ReplaceEvent replaceEvent) {
         //Set to this value for all variables for this replacer
         replaceEvent.setScore(321);
     }
@@ -34,12 +40,13 @@ public class YourPlugin extends JavaPlugin implements VariableReplacer, Listener
     @EventHandler(ignoreCancelled = true)
     public void onPlayerJoin(PlayerJoinEvent joinEvent) {
         //updates global as there is no player specified
-        scoreboardstats.getReplaceManager().updateScore("variable", joinEvent.getPlayer().getLevel());
+        replaceManager.updateScore("variable", joinEvent.getPlayer().getLevel());
     }
 
     @EventHandler(ignoreCancelled = true)
-    public void onWorldChange(PlayerChangedWorldEvent worldChangeEvnet) {
-        scoreboardstats.getReplaceManager().updateScore(worldChangeEvnet.getPlayer(), "worldChanged", 1);
+    public void onWorldChange(PlayerChangedWorldEvent worldChangeEvent) {
+        Player player = worldChangeEvent.getPlayer();
+        replaceManager.updateScore(player, "worldChanged", 1);
     }
 }
 ```
