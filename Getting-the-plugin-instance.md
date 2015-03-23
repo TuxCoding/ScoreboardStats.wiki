@@ -27,10 +27,12 @@ softdepend: [Plugin1, ScoreboardStats, Plugin3]
 ###### Static method since Minecraft 1.7.2
 ```Java
     private void getPluginInstance() {
-        //You should check if the plugin is available first otherwise it would throw a NoClassDefFoundError
+        //You should check if the plugin is available first 
+        //otherwise it would throw a NoClassDefFoundError
         if (Bukkit.getPluginManager().isPluginEnabled("ScoreboardStats")) {
             //Added in 1.7.2
-            ScoreboardStats scoreboardStats = JavaPlugin.getPlugin(ScoreboardStats.class);
+            ScoreboardStats scoreboardStats = JavaPlugin
+                    .getPlugin(ScoreboardStats.class);
         }
     }
 ```
@@ -42,6 +44,8 @@ softdepend: [Plugin1, ScoreboardStats, Plugin3]
 ```Java
     private void getPluginInstance() {
         //returns null if plugin wasn't found
-        ScoreboardStats plugin = (ScoreboardStats) Bukkit.getPluginManager().getPlugin("ScoreboardStats");
+        Plugin plugin = Bukkit.getPluginManager().getPlugin("ScoreboardStats");
+        //you should check this before casting
+        ScoreboardStats scoreboardstats = (ScoreboardStats) plugin;
     }
 ```
