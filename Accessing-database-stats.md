@@ -26,7 +26,7 @@ I prefer this method as this probably won't change because it's in the Bukkit AP
     private PlayerStats getStatsWithInstance(Player player) {
         //returns null if the player isn't loaded yet
         return scoreboardstats.getStatsDatabase().getCachedStats(player);
-        //WARNING: getStatsDatabase() return null if pvpstats tracking is disabled
+        //getStatsDatabase() return null if pvpstats tracking is disabled
     }
 ```
 
@@ -86,7 +86,7 @@ public class DatabaseHook {
     private PlayerStats getStatsWithInstance(Player player) {
         //returns null if the player isn't loaded yet
         return scoreboardstats.getStatsDatabase().getCachedStats(player);
-        //WARNING: getStatsDatabase() return null if pvpstats tracking is disabled
+        //getStatsDatabase() return null if pvpstats tracking is disabled
     }
 
     private void doSomething(Player player) {
