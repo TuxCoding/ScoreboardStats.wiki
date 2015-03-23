@@ -4,7 +4,7 @@ TODO: more documentation
 
 In order to access the ScoreboardStats in the onEnable() method, you need to tell Bukkit to load your plugin after ScoreboardStats. You can do this either with softdepend or depend in your plugin.yml.
 
-Softdepend means that your plugin can still work without ScoreboardStats. Depend would check if the the plugin is available and if not your plugin won't be enabled.
+Softdepend means that your plugin can still work without ScoreboardStats. Depend would check if the the plugin is available and if not your plugin won't be enabled. (See [BukkitWiki](http://wiki.bukkit.org/Plugin_YAML))
 ```Yaml
 ...
 softdepend:
