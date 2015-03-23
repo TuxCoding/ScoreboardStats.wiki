@@ -75,7 +75,8 @@ import org.bukkit.entity.Player;
 public class ReplacerInterface implements VariableReplacer {
 
     public void onReplace(Player player, String var, ReplaceEvent replaceEvent) {
-        //the replacer is only registered for one variable so it will ever be this variable
+        //the replacer is only registered for one variable
+        //so it will ever be this variable
         replaceEvent.setScore(123);
     }
 }
