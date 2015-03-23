@@ -22,6 +22,7 @@ softdepend: [Plugin1, ScoreboardStats, Plugin3]
 ```
 
 ***
+#### Get the instance
 
 ###### Static method since Minecraft 1.7.2
 ```Java
