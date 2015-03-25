@@ -7,8 +7,8 @@ IDEs
 
 Build scripts
 * [[Maven (pom.xml)]]
-* [[Ant (build.xml)]]
 * [[Gradle (build.gradle)]]
+* [[Ant (build.xml)]]
 
 ###### Using the API
 
