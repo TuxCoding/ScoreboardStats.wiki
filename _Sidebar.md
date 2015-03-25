@@ -1,4 +1,4 @@
-###### Development environment
+###### Setting up
 
 IDEs
 * [[Eclipse]]
