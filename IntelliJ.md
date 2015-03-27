@@ -15,7 +15,8 @@ Add the file from the [BukkitDev project page: http://dev.bukkit.org/bukkit-plug
 
 ###### Adding Javadoc (very recommended)
 
-TODOhttp://games647.github.io/ScoreboardStats/
+![Adding external Javadoc](http://fs1.directupload.net/images/150327/jcb2i2cn.jpg)
+http://games647.github.io/ScoreboardStats/
 
 ###### Adding Sources
 
