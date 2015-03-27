@@ -7,6 +7,7 @@ TODO
 ***
 
 Add the file from the [BukkitDev project page: http://dev.bukkit.org/bukkit-plugins/scoreboardstats/](http://dev.bukkit.org/bukkit-plugins/scoreboardstats/)
+
 ![Selecting Jar](http://fs2.directupload.net/images/150327/uj7y2xlk.jpg)
 
 ###### Adding Javadoc (very recommended)
