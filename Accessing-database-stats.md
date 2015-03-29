@@ -152,7 +152,7 @@ public class DatabaseHook {
     private PlayerStats getStatsWithInstance(Player player) {
         //returns null if the player isn't loaded yet
         return scoreboardstats.getStatsDatabase().getCachedStats(player);
-        //WARNING: getStatsDatabase() can return null if pvpstats tracking is disabled
+        //getStatsDatabase() can return null if pvpstats tracking is disabled
     }
 
     private void doSomething(Player player) {
