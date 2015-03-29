@@ -1,5 +1,3 @@
-TODO: more documentation
-
 #### Adding it to the plugin.yml
 
 In order to access the ScoreboardStats in the onEnable() method, you need to tell Bukkit to load your plugin after ScoreboardStats. You can do this either with softdepend or depend in your plugin.yml.
