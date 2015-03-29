@@ -1,5 +1,3 @@
-TODO: more documentation
-
 For more information: [BukkitWiki](http://wiki.bukkit.org/Event_API_Reference)
 
 Some variables only updates on specific action or events. Because of performance reasons we don't want to ask the replacer for new values. Therefore it should notify the ReplaceManager if that event happened. Like here: 
