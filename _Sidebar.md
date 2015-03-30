@@ -16,4 +16,4 @@ Build scripts
 * [[Accessing database stats]]
 * [[Adding Replacers]]
 * [[Updating variables on events]]
-
+* [[Scoreboard API]]
