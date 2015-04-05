@@ -195,7 +195,7 @@ public class DatabaseHook {
         try {
             Connection connection = transaction.getConnection();
             statement = connection.prepareStatement(query);
-            statement.setInt(0, 1);
+            statement.setInt(1, 15);
             statement.executeQuery();
             resultSet = statement.getResultSet();
             //...
