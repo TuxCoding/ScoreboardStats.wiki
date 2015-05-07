@@ -4,7 +4,7 @@ See the sidebar on the right
 
 ##### Useful Links
 
-Javadoc: [games647.github.io/ScoreboardStats](games647.github.io/ScoreboardStats)
+Javadoc: [games647.github.io/ScoreboardStats](http://games647.github.io/ScoreboardStats/)
 
 ###### Jars (Download)
 
