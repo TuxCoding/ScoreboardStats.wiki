@@ -1,5 +1,7 @@
 ###### Setting up
 
+[[Home]]
+
 IDEs
 * [[Eclipse]]
 * [[Netbeans]]
